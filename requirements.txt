@@ -1,0 +1,18 @@
+# Python 3.11 · instalar con: pip install -r requirements.txt
+# Modelo propio (src/modelo_propio.py): solo NumPy
+numpy==2.4.6
+# Datos, tablas y gráficas
+pandas==3.1.2
+matplotlib==3.11.2
+# Solo para generar/cargar datos (make_*, load_*) y métricas (silueta, ARI)
+scikit-learn==1.9.1
+# Leer el Excel original de UCI Online Retail (solo datos/preparar_clientes.py)
+openpyxl==3.1.5
+# Simulador
+streamlit==1.68.0
+# Pruebas
+pytest==9.2.0
+# Notebooks
+notebook==7.6.6
+nbconvert==7.18.0
+ipykernel==7.4.0

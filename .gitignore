@@ -1,0 +1,20 @@
+# Entorno virtual y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos crudos descargados (pesan ~23 MB; ver datos/README.md)
+datos/crudos/
+
+# Configuración local de editores y herramientas
+.vscode/
+.idea/
+.claude/
+.streamlit/secrets.toml
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+~$*
