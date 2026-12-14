@@ -1,0 +1,3 @@
+init,inercia,iteraciones,ARI,% en el mejor mínimo
+random,1493.403 ± 740.183,10.650 ± 3.345,0.742 ± 0.094,15 %
+k-means++,1274.808 ± 343.412,8.400 ± 4.147,0.771 ± 0.067,25 %
