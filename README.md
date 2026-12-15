@@ -4,6 +4,18 @@ Trabajo grupal de fin de ciclo · Base de Conocimiento
 
 Implementamos **K-Means** desde cero en Python y comprobamos que reproduce un ejemplo resuelto a mano. Además estudiamos su comportamiento con experimentos controlados y mostramos el algoritmo paso a paso en un simulador de Streamlit.
 
+## Miembros del Grupo
+
+| Estudiante | Código |
+|---|---|
+| Xander Ortiz | 7560 |
+| Kevin Nono | |
+| Jesús Del Castillo | 7552 |
+| Edison Carpio | 7532 |
+| José Muñoz | 7543 |
+| Steven Pico | 7520 |
+
+
 ## Qué hay en cada carpeta
 
 ```
