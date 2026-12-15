@@ -1,0 +1,4 @@
+segmento n.º,clientes,recencia_mediana,frecuencia_mediana,monto_mediano,segmento
+0,982,252.5,1.0,291.76,bajo valor / inactivos
+1,2039,46.0,2.0,511.12,valor medio
+2,1317,17.0,7.0,2586.67,alto valor / frecuentes
