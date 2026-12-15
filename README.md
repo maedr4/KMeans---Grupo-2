@@ -101,4 +101,4 @@ Toda salida se guarda en `resultados/`.
 | `pais` | País del cliente (90 % Reino Unido) |
 
 ## Repositorio
-[https://github.com/maedr4/KMeans---Grupo-2)]
+[https://github.com/maedr4/KMeans---Grupo-2]
